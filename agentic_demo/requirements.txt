@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-aws
+streamlit
+pydantic
+python-dotenv
+boto3
+langchain-google-genai
+pypdf

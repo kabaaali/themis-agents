@@ -1,0 +1,17 @@
+{
+  "atlas mining equipment solutions pty ltd": {
+    "vendor_name": "Atlas Mining Equipment Solutions Pty Ltd",
+    "contract_id": "NOT_SPECIFIED",
+    "start_date": "2026-01-15",
+    "end_date": "2028-01-14",
+    "max_amount": 150000.0,
+    "payment_terms": "Net 30",
+    "approved_services": [
+      "Haul Truck CAT 797F Ultra-Spec",
+      "Excavator Hitachi EX8000-6",
+      "Drilling Rig Sandvik DR460i"
+    ],
+    "special_conditions": "The Client shall provide a security deposit of AUD $500,000.00 on or before the Commencement Date.",
+    "extracted_at": "2025-11-20T10:23:20.670597"
+  }
+}
